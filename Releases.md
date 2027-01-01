@@ -1,3 +1,11 @@
+# 1.2.1
+
+- Cache Lua modules as they are used so later starts can load compiled code. Outdated or unreadable caches are rebuilt automatically.
+
+For manual updates, remove old .luac files before copying the new scripts.
+
+***
+
 # 1.2.0
 
 - Higher frame rate on the radio (on an X20, Low now flies at 14-17 fps, High at 10-12):
